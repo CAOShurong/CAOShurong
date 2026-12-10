@@ -13,8 +13,8 @@ I am **ShurongCAO**, a PhD student in Electronic Engineering at **The Chinese Un
 
 <!-- upstream-stats:start -->
 
-**174 merged pull requests · 85 upstream repositories**<br>
-<sub>External repositories only · Updated 09 December 2026</sub>
+**175 merged pull requests · 86 upstream repositories**<br>
+<sub>External repositories only · Updated 10 December 2026</sub>
 
 <!-- upstream-stats:end -->
 
